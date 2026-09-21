@@ -5,6 +5,7 @@ set -x
 wmake libo postCalc
 wmake libso foamCalcFunctions
 
+dataConversion/Allwmake
 functionObjects/Allwmake
 
 # ----------------------------------------------------------------- end-of-file

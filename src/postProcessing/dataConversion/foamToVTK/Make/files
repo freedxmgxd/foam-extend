@@ -1,0 +1,8 @@
+vtkMesh.C
+vtkTopo.C
+writeFuns.C
+internalWriter.C
+patchWriter.C
+
+LIB = $(FOAM_LIBBIN)/libvtkMesh
+
