@@ -46,7 +46,7 @@ namespace Foam
 {
 
 /*---------------------------------------------------------------------------*\
-                     Namespace fvm functions Declaration
+                 Namespace fvm laplacian functions Declaration
 \*---------------------------------------------------------------------------*/
 
 namespace fvm

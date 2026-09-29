@@ -44,7 +44,7 @@ namespace Foam
 {
 
 /*---------------------------------------------------------------------------*\
-                     Namespace fvm functions Declaration
+                  Namespace fvm d2dt2 functions Declaration
 \*---------------------------------------------------------------------------*/
 
 namespace fvm

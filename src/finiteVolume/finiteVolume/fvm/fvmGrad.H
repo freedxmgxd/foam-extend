@@ -51,7 +51,7 @@ namespace Foam
 {
 
 /*---------------------------------------------------------------------------*\
-                     Namespace fvm functions Declaration
+                   Namespace fvm grad functions Declaration
 \*---------------------------------------------------------------------------*/
 
 namespace fvm
