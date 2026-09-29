@@ -50,7 +50,7 @@ d2dt2
     return fv::d2dt2Scheme<Type>::New
     (
         vf.mesh(),
-        vf.mesh().schemesDict().ddtScheme("d2dt2(" + vf.name() + ')')
+        vf.mesh().schemesDict().d2dt2Scheme("d2dt2(" + vf.name() + ')')
     )().fvcD2dt2(vf);
 }
 
@@ -66,7 +66,7 @@ d2dt2
     return fv::d2dt2Scheme<Type>::New
     (
         vf.mesh(),
-        vf.mesh().schemesDict().ddtScheme
+        vf.mesh().schemesDict().d2dt2Scheme
         (
             "d2dt2(" + rho.name() + ',' + vf.name() + ')'
         )
