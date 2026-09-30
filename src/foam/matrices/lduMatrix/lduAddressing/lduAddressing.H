@@ -39,7 +39,7 @@ Description
     order but only for groups of edges belonging to each point. An example
     is given below:
     @verbatim
-        owner     eighbour
+        owner     neighbour
         0         1
         0         20
         1         2
