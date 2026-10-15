@@ -39,8 +39,8 @@ regions
 
             donorSuitability
             {
-                type      cellVolumes;
-                threshold 0.2;
+                type      cellVolumeDiff;
+                threshold 0.25;
             }
         }
     }
