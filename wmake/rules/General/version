@@ -6,6 +6,7 @@
 Cvertoo = \
     sed -e 's/VERSION_STRING/$(shell wmakePrintBuild -major)/' \
         -e 's/BUILD_STRING/$(shell wmakePrintBuild -update)/' \
+        -e 's/EXP_DATE/$(shell wmakePrintBuild -date)/' \
         $$SOURCE > $*.C; \
     $(CC) $(c++FLAGS) -c $*.C -o $@
 
