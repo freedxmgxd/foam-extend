@@ -3,6 +3,7 @@ vtkTopo.C
 writeFuns.C
 internalWriter.C
 patchWriter.C
+vtkReader.C
 
 LIB = $(FOAM_LIBBIN)/libvtkMesh
 
